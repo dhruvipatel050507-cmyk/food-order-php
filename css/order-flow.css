@@ -1,0 +1,206 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: #f4f6f9;
+}
+
+/* Center Card */
+.container{
+    max-width: 500px;
+    margin: 60px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Title */
+h2{
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="number"],
+textarea{
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+textarea{
+    resize: none;
+    height: 80px;
+}
+
+/* Buttons */
+input[type="submit"]{
+    width: 100%;
+    padding: 12px;
+    background: #28a745;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover{
+    background: #218838;
+}
+
+/* Payment Box */
+.summary p{
+    margin: 6px 0;
+}
+
+/* SUCCESS PAGE */
+.success-page{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg,#28a745,#5fd38c);
+}
+
+.success-box{
+    background: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 15px;
+    width: 400px;
+}
+
+/* Tick Circle */
+.checkmark{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: #28a745;
+    margin: 0 auto 20px;
+    position: relative;
+}
+
+.checkmark:after{
+    content: '';
+    position: absolute;
+    width: 25px;
+    height: 45px;
+    border: solid white;
+    border-width: 0 6px 6px 0;
+    left: 30px;
+    top: 15px;
+    transform: rotate(45deg);
+}
+
+.success-box h1{
+    color: #28a745;
+    margin-bottom: 10px;
+}
+
+.success-box p{
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.success-box a{
+    display: inline-block;
+    padding: 10px 20px;
+    background: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* ===== CHECKOUT PAGE ===== */
+
+.checkout-wrapper{
+    min-height:80vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#f4f6f9;
+}
+
+.checkout-card{
+    background:#fff;
+    width:100%;
+    max-width:420px;
+    padding:30px;
+    border-radius:14px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.checkout-card h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#2c3e50;
+}
+
+/* FORM GROUP */
+.form-group{
+    margin-bottom:16px;
+}
+
+.form-group label{
+    display:block;
+    font-size:14px;
+    font-weight:600;
+    margin-bottom:6px;
+    color:#333;
+}
+
+.form-group input,
+.form-group textarea{
+    width:100%;
+    padding:11px 12px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:14px;
+    outline:none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus{
+    border-color:#27ae60;
+}
+
+/* BUTTON */
+.btn-next{
+    width:100%;
+    background:#27ae60;
+    color:#fff;
+    border:none;
+    padding:12px;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+.btn-next:hover{
+    background:#219150;
+}
+
+/* MOBILE */
+@media(max-width:480px){
+    .checkout-card{
+        padding:22px;
+    }
+}
+
